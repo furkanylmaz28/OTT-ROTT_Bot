@@ -42415,5 +42415,14 @@
     "pnl_pct": 1.639,
     "exit_ts": "2026-11-29T01:46:13.680747+03:00",
     "reason": "trail"
+  },
+  {
+    "coin": "TIA",
+    "level": "1",
+    "entry_price": 0.3225,
+    "exit_price": 0.3266,
+    "pnl_pct": 1.171,
+    "exit_ts": "2026-11-29T02:01:31.080452+03:00",
+    "reason": "trail"
   }
 ]
