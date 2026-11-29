@@ -42757,5 +42757,32 @@
     "pnl_pct": 0.632,
     "exit_ts": "2026-11-29T15:31:26.891047+03:00",
     "reason": "trail"
+  },
+  {
+    "coin": "AVAX",
+    "level": "0",
+    "entry_price": 6.34,
+    "exit_price": 6.33,
+    "pnl_pct": -0.258,
+    "exit_ts": "2026-11-29T15:46:12.439246+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "DOT",
+    "level": "0",
+    "entry_price": 0.631,
+    "exit_price": 0.629,
+    "pnl_pct": -0.417,
+    "exit_ts": "2026-11-29T15:46:12.439246+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "DOT",
+    "level": "1",
+    "entry_price": 0.631,
+    "exit_price": 0.629,
+    "pnl_pct": -0.417,
+    "exit_ts": "2026-11-29T15:46:12.439246+03:00",
+    "reason": "trend"
   }
 ]
