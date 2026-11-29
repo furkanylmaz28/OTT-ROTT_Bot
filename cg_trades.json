@@ -43072,5 +43072,41 @@
     "pnl_pct": 1.024,
     "exit_ts": "2026-11-29T22:16:13.325415+03:00",
     "reason": "trail"
+  },
+  {
+    "coin": "ADA",
+    "level": "0",
+    "entry_price": 0.1441,
+    "exit_price": 0.1455,
+    "pnl_pct": 0.872,
+    "exit_ts": "2026-11-29T22:31:29.332730+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "LTC",
+    "level": "0",
+    "entry_price": 43.08,
+    "exit_price": 44.03,
+    "pnl_pct": 2.105,
+    "exit_ts": "2026-11-29T22:31:29.332730+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "ETC",
+    "level": "0",
+    "entry_price": 5.71,
+    "exit_price": 5.78,
+    "pnl_pct": 1.126,
+    "exit_ts": "2026-11-29T22:31:29.332730+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "FIL",
+    "level": "0",
+    "entry_price": 0.5132,
+    "exit_price": 0.5187,
+    "pnl_pct": 0.972,
+    "exit_ts": "2026-11-29T22:31:29.332730+03:00",
+    "reason": "trail"
   }
 ]
