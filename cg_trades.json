@@ -43108,5 +43108,23 @@
     "pnl_pct": 0.972,
     "exit_ts": "2026-11-29T22:31:29.332730+03:00",
     "reason": "trail"
+  },
+  {
+    "coin": "NEAR",
+    "level": "0",
+    "entry_price": 2.952,
+    "exit_price": 2.996,
+    "pnl_pct": 1.391,
+    "exit_ts": "2026-11-29T22:46:15.938778+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "INJ",
+    "level": "0",
+    "entry_price": 6.132,
+    "exit_price": 6.201,
+    "pnl_pct": 1.025,
+    "exit_ts": "2026-11-29T22:46:15.938778+03:00",
+    "reason": "trail"
   }
 ]
