@@ -42703,5 +42703,50 @@
     "pnl_pct": -1.005,
     "exit_ts": "2026-11-29T13:31:24.966402+03:00",
     "reason": "trend"
+  },
+  {
+    "coin": "ALGO",
+    "level": "0",
+    "entry_price": 0.0763,
+    "exit_price": 0.076,
+    "pnl_pct": -0.493,
+    "exit_ts": "2026-11-29T14:16:15.944413+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "ALGO",
+    "level": "1",
+    "entry_price": 0.0763,
+    "exit_price": 0.076,
+    "pnl_pct": -0.493,
+    "exit_ts": "2026-11-29T14:16:15.944413+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "SUI",
+    "level": "0",
+    "entry_price": 0.6427,
+    "exit_price": 0.641,
+    "pnl_pct": -0.365,
+    "exit_ts": "2026-11-29T14:16:15.944413+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "IMX",
+    "level": "0",
+    "entry_price": 0.0879,
+    "exit_price": 0.0874,
+    "pnl_pct": -0.669,
+    "exit_ts": "2026-11-29T14:16:15.944413+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "IMX",
+    "level": "1",
+    "entry_price": 0.0879,
+    "exit_price": 0.0874,
+    "pnl_pct": -0.669,
+    "exit_ts": "2026-11-29T14:16:15.944413+03:00",
+    "reason": "trend"
   }
 ]
