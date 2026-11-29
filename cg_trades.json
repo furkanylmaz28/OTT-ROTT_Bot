@@ -43126,5 +43126,14 @@
     "pnl_pct": 1.025,
     "exit_ts": "2026-11-29T22:46:15.938778+03:00",
     "reason": "trail"
+  },
+  {
+    "coin": "DOT",
+    "level": "0",
+    "entry_price": 0.638,
+    "exit_price": 0.625,
+    "pnl_pct": -2.138,
+    "exit_ts": "2026-11-30T00:46:03.556354+03:00",
+    "reason": "trend"
   }
 ]
