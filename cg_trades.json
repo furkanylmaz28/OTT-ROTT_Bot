@@ -42541,5 +42541,23 @@
     "pnl_pct": 2.251,
     "exit_ts": "2026-11-29T09:31:22.945341+03:00",
     "reason": "trail"
+  },
+  {
+    "coin": "ATOM",
+    "level": "0",
+    "entry_price": 1.161,
+    "exit_price": 1.156,
+    "pnl_pct": -0.531,
+    "exit_ts": "2026-11-29T10:01:20.766589+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "ATOM",
+    "level": "1",
+    "entry_price": 1.161,
+    "exit_price": 1.156,
+    "pnl_pct": -0.531,
+    "exit_ts": "2026-11-29T10:01:20.766589+03:00",
+    "reason": "trend"
   }
 ]
