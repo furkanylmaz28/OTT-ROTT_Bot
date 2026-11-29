@@ -42577,5 +42577,14 @@
     "pnl_pct": -0.571,
     "exit_ts": "2026-11-29T11:01:28.488941+03:00",
     "reason": "trend"
+  },
+  {
+    "coin": "ETC",
+    "level": "0",
+    "entry_price": 5.75,
+    "exit_price": 5.66,
+    "pnl_pct": -1.665,
+    "exit_ts": "2026-11-29T11:16:13.699592+03:00",
+    "reason": "trend"
   }
 ]
