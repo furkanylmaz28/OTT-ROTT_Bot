@@ -43036,5 +43036,14 @@
     "pnl_pct": -0.741,
     "exit_ts": "2026-11-29T19:01:24.865211+03:00",
     "reason": "trend"
+  },
+  {
+    "coin": "AVAX",
+    "level": "0",
+    "entry_price": 6.363,
+    "exit_price": 6.463,
+    "pnl_pct": 1.472,
+    "exit_ts": "2026-11-29T20:31:28.090974+03:00",
+    "reason": "trail"
   }
 ]
