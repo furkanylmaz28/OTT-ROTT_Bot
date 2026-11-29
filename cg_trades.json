@@ -42559,5 +42559,23 @@
     "pnl_pct": -0.531,
     "exit_ts": "2026-11-29T10:01:20.766589+03:00",
     "reason": "trend"
+  },
+  {
+    "coin": "DOT",
+    "level": "0",
+    "entry_price": 0.651,
+    "exit_price": 0.634,
+    "pnl_pct": -2.711,
+    "exit_ts": "2026-11-29T11:01:28.488941+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "DOT",
+    "level": "1",
+    "entry_price": 0.637,
+    "exit_price": 0.634,
+    "pnl_pct": -0.571,
+    "exit_ts": "2026-11-29T11:01:28.488941+03:00",
+    "reason": "trend"
   }
 ]
