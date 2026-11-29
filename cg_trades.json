@@ -42748,5 +42748,14 @@
     "pnl_pct": -0.669,
     "exit_ts": "2026-11-29T14:16:15.944413+03:00",
     "reason": "trend"
+  },
+  {
+    "coin": "OP",
+    "level": "0",
+    "entry_price": 0.0683,
+    "exit_price": 0.0688,
+    "pnl_pct": 0.632,
+    "exit_ts": "2026-11-29T15:31:26.891047+03:00",
+    "reason": "trail"
   }
 ]
