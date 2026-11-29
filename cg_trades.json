@@ -42613,5 +42613,32 @@
     "pnl_pct": -1.68,
     "exit_ts": "2026-11-29T11:46:11.077277+03:00",
     "reason": "trend"
+  },
+  {
+    "coin": "XRP",
+    "level": "0",
+    "entry_price": 0.9288,
+    "exit_price": 0.9184,
+    "pnl_pct": -1.22,
+    "exit_ts": "2026-11-29T12:46:11.066909+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "SUI",
+    "level": "0",
+    "entry_price": 0.6537,
+    "exit_price": 0.6414,
+    "pnl_pct": -1.982,
+    "exit_ts": "2026-11-29T12:46:11.066909+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "TIA",
+    "level": "0",
+    "entry_price": 0.3292,
+    "exit_price": 0.3255,
+    "pnl_pct": -1.224,
+    "exit_ts": "2026-11-29T12:46:11.066909+03:00",
+    "reason": "trend"
   }
 ]
