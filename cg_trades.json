@@ -42640,5 +42640,68 @@
     "pnl_pct": -1.224,
     "exit_ts": "2026-11-29T12:46:11.066909+03:00",
     "reason": "trend"
+  },
+  {
+    "coin": "XRP",
+    "level": "0",
+    "entry_price": 0.9198,
+    "exit_price": 0.9175,
+    "pnl_pct": -0.35,
+    "exit_ts": "2026-11-29T13:31:24.966402+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "ADA",
+    "level": "0",
+    "entry_price": 0.1449,
+    "exit_price": 0.1406,
+    "pnl_pct": -3.068,
+    "exit_ts": "2026-11-29T13:31:24.966402+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "ADA",
+    "level": "1",
+    "entry_price": 0.1416,
+    "exit_price": 0.1406,
+    "pnl_pct": -0.806,
+    "exit_ts": "2026-11-29T13:31:24.966402+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "ALGO",
+    "level": "0",
+    "entry_price": 0.0783,
+    "exit_price": 0.076,
+    "pnl_pct": -3.037,
+    "exit_ts": "2026-11-29T13:31:24.966402+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "ALGO",
+    "level": "1",
+    "entry_price": 0.0765,
+    "exit_price": 0.076,
+    "pnl_pct": -0.754,
+    "exit_ts": "2026-11-29T13:31:24.966402+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "IMX",
+    "level": "0",
+    "entry_price": 0.0903,
+    "exit_price": 0.0876,
+    "pnl_pct": -3.09,
+    "exit_ts": "2026-11-29T13:31:24.966402+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "IMX",
+    "level": "1",
+    "entry_price": 0.0884,
+    "exit_price": 0.0876,
+    "pnl_pct": -1.005,
+    "exit_ts": "2026-11-29T13:31:24.966402+03:00",
+    "reason": "trend"
   }
 ]
