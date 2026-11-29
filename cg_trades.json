@@ -42928,5 +42928,32 @@
     "pnl_pct": 1.268,
     "exit_ts": "2026-11-29T16:46:03.737719+03:00",
     "reason": "trail"
+  },
+  {
+    "coin": "ALGO",
+    "level": "0",
+    "entry_price": 0.0762,
+    "exit_price": 0.0785,
+    "pnl_pct": 2.918,
+    "exit_ts": "2026-11-29T17:01:34.628669+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "ALGO",
+    "level": "1",
+    "entry_price": 0.0762,
+    "exit_price": 0.0785,
+    "pnl_pct": 2.918,
+    "exit_ts": "2026-11-29T17:01:34.628669+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "TIA",
+    "level": "0",
+    "entry_price": 0.327,
+    "exit_price": 0.3323,
+    "pnl_pct": 1.521,
+    "exit_ts": "2026-11-29T17:01:34.628669+03:00",
+    "reason": "trail"
   }
 ]
