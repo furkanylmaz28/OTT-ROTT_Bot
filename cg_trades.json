@@ -43054,5 +43054,14 @@
     "pnl_pct": 3.008,
     "exit_ts": "2026-11-29T21:31:15.918199+03:00",
     "reason": "trail"
+  },
+  {
+    "coin": "IMX",
+    "level": "0",
+    "entry_price": 0.0889,
+    "exit_price": 0.0904,
+    "pnl_pct": 1.587,
+    "exit_ts": "2026-11-29T22:01:31.616177+03:00",
+    "reason": "trail"
   }
 ]
