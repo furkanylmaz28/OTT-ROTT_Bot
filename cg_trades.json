@@ -42433,5 +42433,23 @@
     "pnl_pct": 2.732,
     "exit_ts": "2026-11-29T02:46:07.079458+03:00",
     "reason": "trail"
+  },
+  {
+    "coin": "FIL",
+    "level": "0",
+    "entry_price": 0.5248,
+    "exit_price": 0.5087,
+    "pnl_pct": -3.168,
+    "exit_ts": "2026-11-29T03:01:42.069011+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "FIL",
+    "level": "1",
+    "entry_price": 0.5124,
+    "exit_price": 0.5087,
+    "pnl_pct": -0.822,
+    "exit_ts": "2026-11-29T03:01:42.069011+03:00",
+    "reason": "trend"
   }
 ]
