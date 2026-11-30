@@ -43351,5 +43351,14 @@
     "pnl_pct": 1.121,
     "exit_ts": "2026-11-30T06:31:24.690501+03:00",
     "reason": "trail"
+  },
+  {
+    "coin": "ALGO",
+    "level": "0",
+    "entry_price": 0.078,
+    "exit_price": 0.0777,
+    "pnl_pct": -0.485,
+    "exit_ts": "2026-11-30T07:01:26.109383+03:00",
+    "reason": "trend"
   }
 ]
