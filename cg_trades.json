@@ -43360,5 +43360,23 @@
     "pnl_pct": -0.485,
     "exit_ts": "2026-11-30T07:01:26.109383+03:00",
     "reason": "trend"
+  },
+  {
+    "coin": "LINK",
+    "level": "0",
+    "entry_price": 9.067,
+    "exit_price": 9.178,
+    "pnl_pct": 1.124,
+    "exit_ts": "2026-11-30T07:16:00.592761+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "UNI",
+    "level": "0",
+    "entry_price": 4.635,
+    "exit_price": 4.689,
+    "pnl_pct": 1.065,
+    "exit_ts": "2026-11-30T07:16:00.592761+03:00",
+    "reason": "trail"
   }
 ]
