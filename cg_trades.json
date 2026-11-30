@@ -43558,5 +43558,41 @@
     "pnl_pct": -0.384,
     "exit_ts": "2026-11-30T23:16:14.651594+03:00",
     "reason": "trend"
+  },
+  {
+    "coin": "LTC",
+    "level": "0",
+    "entry_price": 42.88,
+    "exit_price": 43.67,
+    "pnl_pct": 1.742,
+    "exit_ts": "2026-12-01T01:31:32.605053+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "INJ",
+    "level": "0",
+    "entry_price": 5.939,
+    "exit_price": 6.017,
+    "pnl_pct": 1.213,
+    "exit_ts": "2026-12-01T01:31:32.605053+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "TIA",
+    "level": "0",
+    "entry_price": 0.3196,
+    "exit_price": 0.3273,
+    "pnl_pct": 2.309,
+    "exit_ts": "2026-12-01T01:31:32.605053+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "SEI",
+    "level": "0",
+    "entry_price": 0.03618,
+    "exit_price": 0.03657,
+    "pnl_pct": 0.978,
+    "exit_ts": "2026-12-01T01:31:32.605053+03:00",
+    "reason": "trail"
   }
 ]
