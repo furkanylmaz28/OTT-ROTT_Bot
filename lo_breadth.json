@@ -1,9 +1,9 @@
 {
-  "ts": "2026-11-27T18:03:31.121192+03:00",
-  "bull": 19,
+  "ts": "2026-11-30T09:33:06.526703+03:00",
+  "bull": 20,
   "bear": 13,
-  "total": 32,
-  "bull_pct": 59.0,
+  "total": 33,
+  "bull_pct": 61.0,
   "bull_syms": [
     "ASELS",
     "ENJSA",
@@ -17,6 +17,7 @@
     "PETKM",
     "SASA",
     "SISE",
+    "TOASO",
     "TTKOM",
     "TUPRS",
     "AEFES",
