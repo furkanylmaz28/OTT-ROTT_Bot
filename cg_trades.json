@@ -43306,5 +43306,50 @@
     "pnl_pct": 2.002,
     "exit_ts": "2026-11-30T05:03:46.756110+03:00",
     "reason": "trail"
+  },
+  {
+    "coin": "ADA",
+    "level": "0",
+    "entry_price": 0.1435,
+    "exit_price": 0.1446,
+    "pnl_pct": 0.667,
+    "exit_ts": "2026-11-30T06:31:24.690501+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "DOT",
+    "level": "0",
+    "entry_price": 0.638,
+    "exit_price": 0.635,
+    "pnl_pct": -0.57,
+    "exit_ts": "2026-11-30T06:31:24.690501+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "FIL",
+    "level": "0",
+    "entry_price": 0.5117,
+    "exit_price": 0.5168,
+    "pnl_pct": 0.897,
+    "exit_ts": "2026-11-30T06:31:24.690501+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "IMX",
+    "level": "0",
+    "entry_price": 0.0893,
+    "exit_price": 0.0902,
+    "pnl_pct": 0.908,
+    "exit_ts": "2026-11-30T06:31:24.690501+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "TIA",
+    "level": "0",
+    "entry_price": 0.3277,
+    "exit_price": 0.3317,
+    "pnl_pct": 1.121,
+    "exit_ts": "2026-11-30T06:31:24.690501+03:00",
+    "reason": "trail"
   }
 ]
