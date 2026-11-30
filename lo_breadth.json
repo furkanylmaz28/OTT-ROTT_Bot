@@ -1,9 +1,9 @@
 {
-  "ts": "2026-11-30T13:32:41.822440+03:00",
-  "bull": 30,
-  "bear": 3,
+  "ts": "2026-11-30T13:47:15.508525+03:00",
+  "bull": 29,
+  "bear": 4,
   "total": 33,
-  "bull_pct": 91.0,
+  "bull_pct": 88.0,
   "bull_syms": [
     "AKBNK",
     "ASELS",
@@ -32,14 +32,16 @@
     "YKBNK",
     "AEFES",
     "HEKTS",
-    "ASTOR",
     "AKSEN",
     "ALARK"
   ],
   "bear_syms": [
     "EKGYO",
     "VAKBN",
-    "ODAS"
+    "ODAS",
+    "ASTOR"
   ],
-  "fresh_bear": []
+  "fresh_bear": [
+    "ASTOR"
+  ]
 }
