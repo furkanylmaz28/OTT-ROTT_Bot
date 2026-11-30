@@ -43522,5 +43522,14 @@
     "pnl_pct": 1.552,
     "exit_ts": "2026-11-30T19:46:13.053538+03:00",
     "reason": "trail"
+  },
+  {
+    "coin": "APT",
+    "level": "0",
+    "entry_price": 0.3705,
+    "exit_price": 0.3764,
+    "pnl_pct": 1.492,
+    "exit_ts": "2026-11-30T20:31:28.177722+03:00",
+    "reason": "trail"
   }
 ]
