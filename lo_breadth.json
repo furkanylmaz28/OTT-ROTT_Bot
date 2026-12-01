@@ -1,11 +1,10 @@
 {
-  "ts": "2026-12-01T15:58:43.643006+03:00",
-  "bull": 30,
+  "ts": "2026-12-01T16:02:44.738253+03:00",
+  "bull": 28,
   "bear": 3,
-  "total": 33,
-  "bull_pct": 91.0,
+  "total": 31,
+  "bull_pct": 90.0,
   "bull_syms": [
-    "AKBNK",
     "ASELS",
     "DOHOL",
     "ENJSA",
@@ -23,7 +22,6 @@
     "SASA",
     "SISE",
     "TAVHL",
-    "THYAO",
     "TOASO",
     "TKFEN",
     "TTKOM",
