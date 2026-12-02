@@ -1,8 +1,8 @@
 {
-  "ts": "2026-12-02T12:17:00.893720+03:00",
-  "bull": 29,
+  "ts": "2026-12-02T12:32:35.505759+03:00",
+  "bull": 28,
   "bear": 4,
-  "total": 33,
+  "total": 32,
   "bull_pct": 88.0,
   "bull_syms": [
     "AKBNK",
@@ -23,7 +23,6 @@
     "SASA",
     "SISE",
     "TAVHL",
-    "THYAO",
     "TOASO",
     "TKFEN",
     "TUPRS",
