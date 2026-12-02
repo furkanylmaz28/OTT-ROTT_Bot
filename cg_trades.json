@@ -43639,5 +43639,14 @@
     "pnl_pct": 0.853,
     "exit_ts": "2026-12-02T16:01:29.258656+03:00",
     "reason": "trail"
+  },
+  {
+    "coin": "LTC",
+    "level": "0",
+    "entry_price": 42.49,
+    "exit_price": 42.29,
+    "pnl_pct": -0.571,
+    "exit_ts": "2026-12-02T23:31:35.546984+03:00",
+    "reason": "trend"
   }
 ]
