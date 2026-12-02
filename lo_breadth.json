@@ -1,9 +1,9 @@
 {
-  "ts": "2026-12-02T12:47:50.847780+03:00",
+  "ts": "2026-12-02T13:03:11.346738+03:00",
   "bull": 29,
-  "bear": 4,
-  "total": 33,
-  "bull_pct": 88.0,
+  "bear": 3,
+  "total": 32,
+  "bull_pct": 91.0,
   "bull_syms": [
     "AKBNK",
     "ASELS",
@@ -38,8 +38,7 @@
   "bear_syms": [
     "EKGYO",
     "SOKM",
-    "TTKOM",
-    "ODAS"
+    "TTKOM"
   ],
   "fresh_bear": [
     "TTKOM"
