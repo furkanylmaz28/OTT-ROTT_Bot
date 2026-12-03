@@ -44323,5 +44323,104 @@
     "pnl_pct": -0.905,
     "exit_ts": "2026-12-03T14:16:16.398623+03:00",
     "reason": "trend"
+  },
+  {
+    "coin": "DOGE",
+    "level": "0",
+    "entry_price": 0.05425,
+    "exit_price": 0.05383,
+    "pnl_pct": -0.874,
+    "exit_ts": "2026-12-03T15:01:27.101749+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "DOGE",
+    "level": "1",
+    "entry_price": 0.05425,
+    "exit_price": 0.05383,
+    "pnl_pct": -0.874,
+    "exit_ts": "2026-12-03T15:01:27.101749+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "DOGE",
+    "level": "2",
+    "entry_price": 0.05425,
+    "exit_price": 0.05383,
+    "pnl_pct": -0.874,
+    "exit_ts": "2026-12-03T15:01:27.101749+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "ATOM",
+    "level": "0",
+    "entry_price": 1.093,
+    "exit_price": 1.092,
+    "pnl_pct": -0.191,
+    "exit_ts": "2026-12-03T15:01:27.101749+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "ATOM",
+    "level": "1",
+    "entry_price": 1.093,
+    "exit_price": 1.092,
+    "pnl_pct": -0.191,
+    "exit_ts": "2026-12-03T15:01:27.101749+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "ATOM",
+    "level": "2",
+    "entry_price": 1.093,
+    "exit_price": 1.092,
+    "pnl_pct": -0.191,
+    "exit_ts": "2026-12-03T15:01:27.101749+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "FIL",
+    "level": "0",
+    "entry_price": 0.4717,
+    "exit_price": 0.4721,
+    "pnl_pct": -0.015,
+    "exit_ts": "2026-12-03T15:01:27.101749+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "FIL",
+    "level": "1",
+    "entry_price": 0.4717,
+    "exit_price": 0.4721,
+    "pnl_pct": -0.015,
+    "exit_ts": "2026-12-03T15:01:27.101749+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "FIL",
+    "level": "2",
+    "entry_price": 0.4717,
+    "exit_price": 0.4721,
+    "pnl_pct": -0.015,
+    "exit_ts": "2026-12-03T15:01:27.101749+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "HBAR",
+    "level": "0",
+    "entry_price": 0.04823,
+    "exit_price": 0.04821,
+    "pnl_pct": -0.141,
+    "exit_ts": "2026-12-03T15:01:27.101749+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "HBAR",
+    "level": "1",
+    "entry_price": 0.04823,
+    "exit_price": 0.04821,
+    "pnl_pct": -0.141,
+    "exit_ts": "2026-12-03T15:01:27.101749+03:00",
+    "reason": "trend"
   }
 ]
