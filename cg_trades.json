@@ -43936,5 +43936,41 @@
     "pnl_pct": -0.387,
     "exit_ts": "2026-12-03T11:46:06.554692+03:00",
     "reason": "trend"
+  },
+  {
+    "coin": "SOL",
+    "level": "0",
+    "entry_price": 66.96,
+    "exit_price": 66.85,
+    "pnl_pct": -0.264,
+    "exit_ts": "2026-12-03T12:01:25.495981+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "SOL",
+    "level": "1",
+    "entry_price": 66.96,
+    "exit_price": 66.85,
+    "pnl_pct": -0.264,
+    "exit_ts": "2026-12-03T12:01:25.495981+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "SOL",
+    "level": "2",
+    "entry_price": 66.96,
+    "exit_price": 66.85,
+    "pnl_pct": -0.264,
+    "exit_ts": "2026-12-03T12:01:25.495981+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "INJ",
+    "level": "0",
+    "entry_price": 5.895,
+    "exit_price": 6.007,
+    "pnl_pct": 1.8,
+    "exit_ts": "2026-12-03T12:01:25.495981+03:00",
+    "reason": "trail"
   }
 ]
