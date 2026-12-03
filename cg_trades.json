@@ -45664,5 +45664,185 @@
     "pnl_pct": 3.299,
     "exit_ts": "2026-12-04T01:46:09.044203+03:00",
     "reason": "trail"
+  },
+  {
+    "coin": "ETH",
+    "level": "0",
+    "entry_price": 1609.48,
+    "exit_price": 1629.02,
+    "pnl_pct": 1.114,
+    "exit_ts": "2026-12-04T02:01:32.331520+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "BNB",
+    "level": "0",
+    "entry_price": 515.64,
+    "exit_price": 522.88,
+    "pnl_pct": 1.304,
+    "exit_ts": "2026-12-04T02:01:32.331520+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "BNB",
+    "level": "1",
+    "entry_price": 515.64,
+    "exit_price": 522.88,
+    "pnl_pct": 1.304,
+    "exit_ts": "2026-12-04T02:01:32.331520+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "BNB",
+    "level": "2",
+    "entry_price": 515.64,
+    "exit_price": 522.88,
+    "pnl_pct": 1.304,
+    "exit_ts": "2026-12-04T02:01:32.331520+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "ADA",
+    "level": "1",
+    "entry_price": 0.1399,
+    "exit_price": 0.1419,
+    "pnl_pct": 1.33,
+    "exit_ts": "2026-12-04T02:01:32.331520+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "DOGE",
+    "level": "0",
+    "entry_price": 0.05643,
+    "exit_price": 0.05695,
+    "pnl_pct": 0.821,
+    "exit_ts": "2026-12-04T02:01:32.331520+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "DOGE",
+    "level": "1",
+    "entry_price": 0.05581,
+    "exit_price": 0.05695,
+    "pnl_pct": 1.943,
+    "exit_ts": "2026-12-04T02:01:32.331520+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "AVAX",
+    "level": "1",
+    "entry_price": 6.154,
+    "exit_price": 6.3,
+    "pnl_pct": 2.272,
+    "exit_ts": "2026-12-04T02:01:32.331520+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "LINK",
+    "level": "1",
+    "entry_price": 8.602,
+    "exit_price": 8.701,
+    "pnl_pct": 1.051,
+    "exit_ts": "2026-12-04T02:01:32.331520+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "BCH",
+    "level": "0",
+    "entry_price": 206.8,
+    "exit_price": 209.9,
+    "pnl_pct": 1.399,
+    "exit_ts": "2026-12-04T02:01:32.331520+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "BCH",
+    "level": "1",
+    "entry_price": 201.9,
+    "exit_price": 209.9,
+    "pnl_pct": 3.862,
+    "exit_ts": "2026-12-04T02:01:32.331520+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "UNI",
+    "level": "2",
+    "entry_price": 4.474,
+    "exit_price": 4.555,
+    "pnl_pct": 1.71,
+    "exit_ts": "2026-12-04T02:01:32.331520+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "ATOM",
+    "level": "2",
+    "entry_price": 1.095,
+    "exit_price": 1.12,
+    "pnl_pct": 2.183,
+    "exit_ts": "2026-12-04T02:01:32.331520+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "FIL",
+    "level": "0",
+    "entry_price": 0.4993,
+    "exit_price": 0.5035,
+    "pnl_pct": 0.741,
+    "exit_ts": "2026-12-04T02:01:32.331520+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "FIL",
+    "level": "1",
+    "entry_price": 0.4951,
+    "exit_price": 0.5035,
+    "pnl_pct": 1.597,
+    "exit_ts": "2026-12-04T02:01:32.331520+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "FIL",
+    "level": "2",
+    "entry_price": 0.4804,
+    "exit_price": 0.5035,
+    "pnl_pct": 4.708,
+    "exit_ts": "2026-12-04T02:01:32.331520+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "APT",
+    "level": "0",
+    "entry_price": 0.3721,
+    "exit_price": 0.3833,
+    "pnl_pct": 2.91,
+    "exit_ts": "2026-12-04T02:01:32.331520+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "SUI",
+    "level": "0",
+    "entry_price": 0.6476,
+    "exit_price": 0.6565,
+    "pnl_pct": 1.274,
+    "exit_ts": "2026-12-04T02:01:32.331520+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "SUI",
+    "level": "1",
+    "entry_price": 0.6347,
+    "exit_price": 0.6565,
+    "pnl_pct": 3.335,
+    "exit_ts": "2026-12-04T02:01:32.331520+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "HBAR",
+    "level": "0",
+    "entry_price": 0.04984,
+    "exit_price": 0.0505,
+    "pnl_pct": 1.224,
+    "exit_ts": "2026-12-04T02:01:32.331520+03:00",
+    "reason": "trail"
   }
 ]
