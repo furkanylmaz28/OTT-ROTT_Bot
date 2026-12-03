@@ -45439,5 +45439,50 @@
     "pnl_pct": -2.85,
     "exit_ts": "2026-12-03T21:31:20.915929+03:00",
     "reason": "trend"
+  },
+  {
+    "coin": "BNB",
+    "level": "0",
+    "entry_price": 509.57,
+    "exit_price": 508.21,
+    "pnl_pct": -0.367,
+    "exit_ts": "2026-12-03T22:16:04.248305+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "BNB",
+    "level": "1",
+    "entry_price": 509.57,
+    "exit_price": 508.21,
+    "pnl_pct": -0.367,
+    "exit_ts": "2026-12-03T22:16:04.248305+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "BNB",
+    "level": "2",
+    "entry_price": 509.57,
+    "exit_price": 508.21,
+    "pnl_pct": -0.367,
+    "exit_ts": "2026-12-03T22:16:04.248305+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "LTC",
+    "level": "0",
+    "entry_price": 40.12,
+    "exit_price": 40.04,
+    "pnl_pct": -0.299,
+    "exit_ts": "2026-12-03T22:16:04.248305+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "LTC",
+    "level": "1",
+    "entry_price": 40.12,
+    "exit_price": 40.04,
+    "pnl_pct": -0.299,
+    "exit_ts": "2026-12-03T22:16:04.248305+03:00",
+    "reason": "trend"
   }
 ]
