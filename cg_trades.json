@@ -45079,5 +45079,140 @@
     "pnl_pct": 1.148,
     "exit_ts": "2026-12-03T18:46:08.059106+03:00",
     "reason": "trail"
+  },
+  {
+    "coin": "ADA",
+    "level": "0",
+    "entry_price": 0.1358,
+    "exit_price": 0.1425,
+    "pnl_pct": 4.834,
+    "exit_ts": "2026-12-03T19:16:08.502202+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "ADA",
+    "level": "1",
+    "entry_price": 0.1358,
+    "exit_price": 0.1425,
+    "pnl_pct": 4.834,
+    "exit_ts": "2026-12-03T19:16:08.502202+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "ADA",
+    "level": "2",
+    "entry_price": 0.1358,
+    "exit_price": 0.1425,
+    "pnl_pct": 4.834,
+    "exit_ts": "2026-12-03T19:16:08.502202+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "DOT",
+    "level": "0",
+    "entry_price": 0.647,
+    "exit_price": 0.656,
+    "pnl_pct": 1.291,
+    "exit_ts": "2026-12-03T19:16:08.502202+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "DOT",
+    "level": "1",
+    "entry_price": 0.621,
+    "exit_price": 0.656,
+    "pnl_pct": 5.536,
+    "exit_ts": "2026-12-03T19:16:08.502202+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "UNI",
+    "level": "1",
+    "entry_price": 4.585,
+    "exit_price": 4.653,
+    "pnl_pct": 1.383,
+    "exit_ts": "2026-12-03T19:16:08.502202+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "ATOM",
+    "level": "0",
+    "entry_price": 1.119,
+    "exit_price": 1.136,
+    "pnl_pct": 1.419,
+    "exit_ts": "2026-12-03T19:16:08.502202+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "ATOM",
+    "level": "1",
+    "entry_price": 1.119,
+    "exit_price": 1.136,
+    "pnl_pct": 1.419,
+    "exit_ts": "2026-12-03T19:16:08.502202+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "ETC",
+    "level": "0",
+    "entry_price": 5.34,
+    "exit_price": 5.4,
+    "pnl_pct": 1.024,
+    "exit_ts": "2026-12-03T19:16:08.502202+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "ETC",
+    "level": "1",
+    "entry_price": 5.34,
+    "exit_price": 5.4,
+    "pnl_pct": 1.024,
+    "exit_ts": "2026-12-03T19:16:08.502202+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "FIL",
+    "level": "0",
+    "entry_price": 0.4956,
+    "exit_price": 0.4993,
+    "pnl_pct": 0.647,
+    "exit_ts": "2026-12-03T19:16:08.502202+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "FIL",
+    "level": "1",
+    "entry_price": 0.4956,
+    "exit_price": 0.4993,
+    "pnl_pct": 0.647,
+    "exit_ts": "2026-12-03T19:16:08.502202+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "IMX",
+    "level": "0",
+    "entry_price": 0.0886,
+    "exit_price": 0.0895,
+    "pnl_pct": 0.916,
+    "exit_ts": "2026-12-03T19:16:08.502202+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "SEI",
+    "level": "0",
+    "entry_price": 0.0343,
+    "exit_price": 0.03477,
+    "pnl_pct": 1.27,
+    "exit_ts": "2026-12-03T19:16:08.502202+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "SEI",
+    "level": "1",
+    "entry_price": 0.0343,
+    "exit_price": 0.03477,
+    "pnl_pct": 1.27,
+    "exit_ts": "2026-12-03T19:16:08.502202+03:00",
+    "reason": "trail"
   }
 ]
