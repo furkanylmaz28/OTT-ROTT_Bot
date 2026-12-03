@@ -45853,5 +45853,32 @@
     "pnl_pct": 1.273,
     "exit_ts": "2026-12-04T02:16:11.681983+03:00",
     "reason": "trail"
+  },
+  {
+    "coin": "XRP",
+    "level": "0",
+    "entry_price": 0.8728,
+    "exit_price": 0.8516,
+    "pnl_pct": -2.529,
+    "exit_ts": "2026-12-04T02:31:16.668256+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "XRP",
+    "level": "1",
+    "entry_price": 0.8728,
+    "exit_price": 0.8516,
+    "pnl_pct": -2.529,
+    "exit_ts": "2026-12-04T02:31:16.668256+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "XRP",
+    "level": "2",
+    "entry_price": 0.8708,
+    "exit_price": 0.8516,
+    "pnl_pct": -2.305,
+    "exit_ts": "2026-12-04T02:31:16.668256+03:00",
+    "reason": "trend"
   }
 ]
