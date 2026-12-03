@@ -45043,5 +45043,41 @@
     "pnl_pct": 4.882,
     "exit_ts": "2026-12-03T18:01:29.218218+03:00",
     "reason": "trail"
+  },
+  {
+    "coin": "HBAR",
+    "level": "0",
+    "entry_price": 0.04936,
+    "exit_price": 0.05183,
+    "pnl_pct": 4.904,
+    "exit_ts": "2026-12-03T18:46:08.059106+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "HBAR",
+    "level": "1",
+    "entry_price": 0.04888,
+    "exit_price": 0.05183,
+    "pnl_pct": 5.935,
+    "exit_ts": "2026-12-03T18:46:08.059106+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "TIA",
+    "level": "0",
+    "entry_price": 0.3124,
+    "exit_price": 0.3163,
+    "pnl_pct": 1.148,
+    "exit_ts": "2026-12-03T18:46:08.059106+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "TIA",
+    "level": "1",
+    "entry_price": 0.3124,
+    "exit_price": 0.3163,
+    "pnl_pct": 1.148,
+    "exit_ts": "2026-12-03T18:46:08.059106+03:00",
+    "reason": "trail"
   }
 ]
