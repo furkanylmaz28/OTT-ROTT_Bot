@@ -43720,5 +43720,41 @@
     "pnl_pct": -1.021,
     "exit_ts": "2026-12-03T09:01:18.900107+03:00",
     "reason": "trend"
+  },
+  {
+    "coin": "LINK",
+    "level": "0",
+    "entry_price": 8.894,
+    "exit_price": 8.603,
+    "pnl_pct": -3.372,
+    "exit_ts": "2026-12-03T09:16:12.169381+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "LINK",
+    "level": "1",
+    "entry_price": 8.648,
+    "exit_price": 8.603,
+    "pnl_pct": -0.62,
+    "exit_ts": "2026-12-03T09:16:12.169381+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "HBAR",
+    "level": "0",
+    "entry_price": 0.05065,
+    "exit_price": 0.0486,
+    "pnl_pct": -4.147,
+    "exit_ts": "2026-12-03T09:16:12.169381+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "HBAR",
+    "level": "1",
+    "entry_price": 0.04916,
+    "exit_price": 0.0486,
+    "pnl_pct": -1.239,
+    "exit_ts": "2026-12-03T09:16:12.169381+03:00",
+    "reason": "trend"
   }
 ]
