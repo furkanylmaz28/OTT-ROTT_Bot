@@ -1,9 +1,9 @@
 {
-  "ts": "2026-12-03T10:32:49.990910+03:00",
-  "bull": 23,
-  "bear": 10,
+  "ts": "2026-12-03T10:47:11.829005+03:00",
+  "bull": 22,
+  "bear": 11,
   "total": 33,
-  "bull_pct": 70.0,
+  "bull_pct": 67.0,
   "bull_syms": [
     "AKBNK",
     "ASELS",
@@ -11,7 +11,6 @@
     "ENJSA",
     "ENKAI",
     "EREGL",
-    "FROTO",
     "GUBRF",
     "HALKB",
     "ISCTR",
@@ -31,6 +30,7 @@
   ],
   "bear_syms": [
     "EKGYO",
+    "FROTO",
     "PETKM",
     "PGSUS",
     "SASA",
@@ -42,6 +42,7 @@
     "AKSEN"
   ],
   "fresh_bear": [
+    "FROTO",
     "PETKM",
     "PGSUS",
     "SASA",
