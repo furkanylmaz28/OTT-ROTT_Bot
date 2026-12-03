@@ -45223,5 +45223,86 @@
     "pnl_pct": 1.899,
     "exit_ts": "2026-12-03T19:31:20.017239+03:00",
     "reason": "trail"
+  },
+  {
+    "coin": "DOGE",
+    "level": "0",
+    "entry_price": 0.05565,
+    "exit_price": 0.05643,
+    "pnl_pct": 1.302,
+    "exit_ts": "2026-12-03T19:46:02.257012+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "DOGE",
+    "level": "1",
+    "entry_price": 0.05565,
+    "exit_price": 0.05643,
+    "pnl_pct": 1.302,
+    "exit_ts": "2026-12-03T19:46:02.257012+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "AVAX",
+    "level": "0",
+    "entry_price": 6.139,
+    "exit_price": 6.31,
+    "pnl_pct": 2.685,
+    "exit_ts": "2026-12-03T19:46:02.257012+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "AVAX",
+    "level": "1",
+    "entry_price": 6.139,
+    "exit_price": 6.31,
+    "pnl_pct": 2.685,
+    "exit_ts": "2026-12-03T19:46:02.257012+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "LINK",
+    "level": "0",
+    "entry_price": 8.521,
+    "exit_price": 8.685,
+    "pnl_pct": 1.825,
+    "exit_ts": "2026-12-03T19:46:02.257012+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "LINK",
+    "level": "1",
+    "entry_price": 8.521,
+    "exit_price": 8.685,
+    "pnl_pct": 1.825,
+    "exit_ts": "2026-12-03T19:46:02.257012+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "SUI",
+    "level": "0",
+    "entry_price": 0.6148,
+    "exit_price": 0.6476,
+    "pnl_pct": 5.235,
+    "exit_ts": "2026-12-03T19:46:02.257012+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "SUI",
+    "level": "1",
+    "entry_price": 0.6148,
+    "exit_price": 0.6476,
+    "pnl_pct": 5.235,
+    "exit_ts": "2026-12-03T19:46:02.257012+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "SUI",
+    "level": "2",
+    "entry_price": 0.6148,
+    "exit_price": 0.6476,
+    "pnl_pct": 5.235,
+    "exit_ts": "2026-12-03T19:46:02.257012+03:00",
+    "reason": "trail"
   }
 ]
