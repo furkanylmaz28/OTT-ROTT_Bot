@@ -45214,5 +45214,14 @@
     "pnl_pct": 1.27,
     "exit_ts": "2026-12-03T19:16:08.502202+03:00",
     "reason": "trail"
+  },
+  {
+    "coin": "BCH",
+    "level": "0",
+    "entry_price": 205.1,
+    "exit_price": 209.2,
+    "pnl_pct": 1.899,
+    "exit_ts": "2026-12-03T19:31:20.017239+03:00",
+    "reason": "trail"
   }
 ]
