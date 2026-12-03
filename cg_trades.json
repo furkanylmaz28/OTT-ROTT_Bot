@@ -44557,5 +44557,50 @@
     "pnl_pct": -4.96,
     "exit_ts": "2026-12-03T15:16:10.102695+03:00",
     "reason": "trend"
+  },
+  {
+    "coin": "NEAR",
+    "level": "0",
+    "entry_price": 3.034,
+    "exit_price": 3.078,
+    "pnl_pct": 1.35,
+    "exit_ts": "2026-12-03T15:46:05.794712+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "INJ",
+    "level": "1",
+    "entry_price": 5.758,
+    "exit_price": 5.931,
+    "pnl_pct": 2.905,
+    "exit_ts": "2026-12-03T15:46:05.794712+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "IMX",
+    "level": "0",
+    "entry_price": 0.0836,
+    "exit_price": 0.0833,
+    "pnl_pct": -0.459,
+    "exit_ts": "2026-12-03T15:46:05.794712+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "IMX",
+    "level": "1",
+    "entry_price": 0.0836,
+    "exit_price": 0.0833,
+    "pnl_pct": -0.459,
+    "exit_ts": "2026-12-03T15:46:05.794712+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "IMX",
+    "level": "2",
+    "entry_price": 0.0836,
+    "exit_price": 0.0833,
+    "pnl_pct": -0.459,
+    "exit_ts": "2026-12-03T15:46:05.794712+03:00",
+    "reason": "trend"
   }
 ]
