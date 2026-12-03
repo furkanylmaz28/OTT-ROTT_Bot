@@ -45304,5 +45304,50 @@
     "pnl_pct": 5.235,
     "exit_ts": "2026-12-03T19:46:02.257012+03:00",
     "reason": "trail"
+  },
+  {
+    "coin": "SOL",
+    "level": "0",
+    "entry_price": 65.89,
+    "exit_price": 68.57,
+    "pnl_pct": 3.967,
+    "exit_ts": "2026-12-03T20:01:25.546653+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "SOL",
+    "level": "1",
+    "entry_price": 65.89,
+    "exit_price": 68.57,
+    "pnl_pct": 3.967,
+    "exit_ts": "2026-12-03T20:01:25.546653+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "SOL",
+    "level": "2",
+    "entry_price": 65.89,
+    "exit_price": 68.57,
+    "pnl_pct": 3.967,
+    "exit_ts": "2026-12-03T20:01:25.546653+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "XRP",
+    "level": "0",
+    "entry_price": 0.8928,
+    "exit_price": 0.8774,
+    "pnl_pct": -1.825,
+    "exit_ts": "2026-12-03T20:01:25.546653+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "XRP",
+    "level": "1",
+    "entry_price": 0.8928,
+    "exit_price": 0.8774,
+    "pnl_pct": -1.825,
+    "exit_ts": "2026-12-03T20:01:25.546653+03:00",
+    "reason": "trend"
   }
 ]
