@@ -45484,5 +45484,95 @@
     "pnl_pct": -0.299,
     "exit_ts": "2026-12-03T22:16:04.248305+03:00",
     "reason": "trend"
+  },
+  {
+    "coin": "BTC",
+    "level": "0",
+    "entry_price": 52905.61,
+    "exit_price": 52477.84,
+    "pnl_pct": -0.909,
+    "exit_ts": "2026-12-03T23:31:25.411140+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "BTC",
+    "level": "1",
+    "entry_price": 52905.61,
+    "exit_price": 52477.84,
+    "pnl_pct": -0.909,
+    "exit_ts": "2026-12-03T23:31:25.411140+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "BTC",
+    "level": "2",
+    "entry_price": 52905.61,
+    "exit_price": 52477.84,
+    "pnl_pct": -0.909,
+    "exit_ts": "2026-12-03T23:31:25.411140+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "ETH",
+    "level": "1",
+    "entry_price": 1578.65,
+    "exit_price": 1605.12,
+    "pnl_pct": 1.577,
+    "exit_ts": "2026-12-03T23:31:25.411140+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "SOL",
+    "level": "2",
+    "entry_price": 66.81,
+    "exit_price": 67.49,
+    "pnl_pct": 0.918,
+    "exit_ts": "2026-12-03T23:31:25.411140+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "XRP",
+    "level": "0",
+    "entry_price": 0.86,
+    "exit_price": 0.8546,
+    "pnl_pct": -0.728,
+    "exit_ts": "2026-12-03T23:31:25.411140+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "XRP",
+    "level": "1",
+    "entry_price": 0.86,
+    "exit_price": 0.8546,
+    "pnl_pct": -0.728,
+    "exit_ts": "2026-12-03T23:31:25.411140+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "XRP",
+    "level": "2",
+    "entry_price": 0.86,
+    "exit_price": 0.8546,
+    "pnl_pct": -0.728,
+    "exit_ts": "2026-12-03T23:31:25.411140+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "ADA",
+    "level": "2",
+    "entry_price": 0.137,
+    "exit_price": 0.1383,
+    "pnl_pct": 0.849,
+    "exit_ts": "2026-12-03T23:31:25.411140+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "DOT",
+    "level": "1",
+    "entry_price": 0.631,
+    "exit_price": 0.638,
+    "pnl_pct": 1.009,
+    "exit_ts": "2026-12-03T23:31:25.411140+03:00",
+    "reason": "trail"
   }
 ]
