@@ -45646,5 +45646,23 @@
     "pnl_pct": 1.587,
     "exit_ts": "2026-12-04T01:01:32.123727+03:00",
     "reason": "trail"
+  },
+  {
+    "coin": "SOL",
+    "level": "0",
+    "entry_price": 68.57,
+    "exit_price": 70.28,
+    "pnl_pct": 2.394,
+    "exit_ts": "2026-12-04T01:46:09.044203+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "SOL",
+    "level": "1",
+    "entry_price": 67.97,
+    "exit_price": 70.28,
+    "pnl_pct": 3.299,
+    "exit_ts": "2026-12-04T01:46:09.044203+03:00",
+    "reason": "trail"
   }
 ]
