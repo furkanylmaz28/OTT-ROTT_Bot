@@ -45349,5 +45349,50 @@
     "pnl_pct": -1.825,
     "exit_ts": "2026-12-03T20:01:25.546653+03:00",
     "reason": "trend"
+  },
+  {
+    "coin": "BTC",
+    "level": "0",
+    "entry_price": 54748.1,
+    "exit_price": 53799.58,
+    "pnl_pct": -1.833,
+    "exit_ts": "2026-12-03T20:16:13.413081+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "BTC",
+    "level": "1",
+    "entry_price": 54748.1,
+    "exit_price": 53799.58,
+    "pnl_pct": -1.833,
+    "exit_ts": "2026-12-03T20:16:13.413081+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "BTC",
+    "level": "2",
+    "entry_price": 54748.1,
+    "exit_price": 53799.58,
+    "pnl_pct": -1.833,
+    "exit_ts": "2026-12-03T20:16:13.413081+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "ETH",
+    "level": "0",
+    "entry_price": 1556.71,
+    "exit_price": 1609.48,
+    "pnl_pct": 3.29,
+    "exit_ts": "2026-12-03T20:16:13.413081+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "ETH",
+    "level": "1",
+    "entry_price": 1556.71,
+    "exit_price": 1609.48,
+    "pnl_pct": 3.29,
+    "exit_ts": "2026-12-03T20:16:13.413081+03:00",
+    "reason": "trail"
   }
 ]
