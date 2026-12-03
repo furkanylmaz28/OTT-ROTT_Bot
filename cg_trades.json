@@ -44026,5 +44026,59 @@
     "pnl_pct": -0.334,
     "exit_ts": "2026-12-03T12:31:23.445505+03:00",
     "reason": "trend"
+  },
+  {
+    "coin": "ETH",
+    "level": "0",
+    "entry_price": 1620.39,
+    "exit_price": 1543.04,
+    "pnl_pct": -4.874,
+    "exit_ts": "2026-12-03T12:46:02.004947+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "ETH",
+    "level": "1",
+    "entry_price": 1583.12,
+    "exit_price": 1543.04,
+    "pnl_pct": -2.632,
+    "exit_ts": "2026-12-03T12:46:02.004947+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "BNB",
+    "level": "0",
+    "entry_price": 547.86,
+    "exit_price": 522.12,
+    "pnl_pct": -4.798,
+    "exit_ts": "2026-12-03T12:46:02.004947+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "BNB",
+    "level": "1",
+    "entry_price": 536.26,
+    "exit_price": 522.12,
+    "pnl_pct": -2.737,
+    "exit_ts": "2026-12-03T12:46:02.004947+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "BCH",
+    "level": "0",
+    "entry_price": 208.2,
+    "exit_price": 198.2,
+    "pnl_pct": -4.903,
+    "exit_ts": "2026-12-03T12:46:02.004947+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "BCH",
+    "level": "1",
+    "entry_price": 203.0,
+    "exit_price": 198.2,
+    "pnl_pct": -2.465,
+    "exit_ts": "2026-12-03T12:46:02.004947+03:00",
+    "reason": "trend"
   }
 ]
