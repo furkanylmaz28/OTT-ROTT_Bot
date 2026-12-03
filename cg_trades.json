@@ -43810,5 +43810,77 @@
     "pnl_pct": 1.162,
     "exit_ts": "2026-12-03T10:16:13.473618+03:00",
     "reason": "trail"
+  },
+  {
+    "coin": "XRP",
+    "level": "0",
+    "entry_price": 0.9225,
+    "exit_price": 0.8946,
+    "pnl_pct": -3.124,
+    "exit_ts": "2026-12-03T10:31:16.622325+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "XRP",
+    "level": "1",
+    "entry_price": 0.903,
+    "exit_price": 0.8946,
+    "pnl_pct": -1.03,
+    "exit_ts": "2026-12-03T10:31:16.622325+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "LINK",
+    "level": "0",
+    "entry_price": 8.726,
+    "exit_price": 8.578,
+    "pnl_pct": -1.796,
+    "exit_ts": "2026-12-03T10:31:16.622325+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "LINK",
+    "level": "1",
+    "entry_price": 8.678,
+    "exit_price": 8.578,
+    "pnl_pct": -1.252,
+    "exit_ts": "2026-12-03T10:31:16.622325+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "NEAR",
+    "level": "0",
+    "entry_price": 3.048,
+    "exit_price": 3.085,
+    "pnl_pct": 1.114,
+    "exit_ts": "2026-12-03T10:31:16.622325+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "INJ",
+    "level": "1",
+    "entry_price": 5.789,
+    "exit_price": 5.875,
+    "pnl_pct": 1.386,
+    "exit_ts": "2026-12-03T10:31:16.622325+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "HBAR",
+    "level": "0",
+    "entry_price": 0.04924,
+    "exit_price": 0.04859,
+    "pnl_pct": -1.42,
+    "exit_ts": "2026-12-03T10:31:16.622325+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "HBAR",
+    "level": "1",
+    "entry_price": 0.04918,
+    "exit_price": 0.04859,
+    "pnl_pct": -1.3,
+    "exit_ts": "2026-12-03T10:31:16.622325+03:00",
+    "reason": "trend"
   }
 ]
