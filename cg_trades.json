@@ -46699,5 +46699,32 @@
     "pnl_pct": -2.591,
     "exit_ts": "2026-12-04T17:15:58.426494+03:00",
     "reason": "trend"
+  },
+  {
+    "coin": "TRX",
+    "level": "0",
+    "entry_price": 0.2801,
+    "exit_price": 0.2828,
+    "pnl_pct": 0.864,
+    "exit_ts": "2026-12-04T17:31:20.605457+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "ATOM",
+    "level": "0",
+    "entry_price": 1.096,
+    "exit_price": 1.087,
+    "pnl_pct": -0.921,
+    "exit_ts": "2026-12-04T17:31:20.605457+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "ATOM",
+    "level": "1",
+    "entry_price": 1.096,
+    "exit_price": 1.087,
+    "pnl_pct": -0.921,
+    "exit_ts": "2026-12-04T17:31:20.605457+03:00",
+    "reason": "trend"
   }
 ]
