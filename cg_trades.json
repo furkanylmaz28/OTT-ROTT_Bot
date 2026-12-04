@@ -46375,5 +46375,23 @@
     "pnl_pct": -0.53,
     "exit_ts": "2026-12-04T12:16:34.794604+03:00",
     "reason": "trend"
+  },
+  {
+    "coin": "ETH",
+    "level": "0",
+    "entry_price": 1551.94,
+    "exit_price": 1546.67,
+    "pnl_pct": -0.44,
+    "exit_ts": "2026-12-04T12:31:21.901220+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "ETH",
+    "level": "1",
+    "entry_price": 1551.94,
+    "exit_price": 1546.67,
+    "pnl_pct": -0.44,
+    "exit_ts": "2026-12-04T12:31:21.901220+03:00",
+    "reason": "trend"
   }
 ]
