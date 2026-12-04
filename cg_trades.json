@@ -46537,5 +46537,23 @@
     "pnl_pct": -1.252,
     "exit_ts": "2026-12-04T14:01:28.697140+03:00",
     "reason": "trend"
+  },
+  {
+    "coin": "IMX",
+    "level": "0",
+    "entry_price": 0.0866,
+    "exit_price": 0.0861,
+    "pnl_pct": -0.677,
+    "exit_ts": "2026-12-04T14:31:22.266506+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "IMX",
+    "level": "1",
+    "entry_price": 0.0866,
+    "exit_price": 0.0861,
+    "pnl_pct": -0.677,
+    "exit_ts": "2026-12-04T14:31:22.266506+03:00",
+    "reason": "trend"
   }
 ]
