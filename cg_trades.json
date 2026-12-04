@@ -46042,5 +46042,50 @@
     "pnl_pct": -2.121,
     "exit_ts": "2026-12-04T08:16:13.443935+03:00",
     "reason": "trend"
+  },
+  {
+    "coin": "ADA",
+    "level": "1",
+    "entry_price": 0.1389,
+    "exit_price": 0.1402,
+    "pnl_pct": 0.836,
+    "exit_ts": "2026-12-04T10:01:24.328607+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "DOGE",
+    "level": "1",
+    "entry_price": 0.05521,
+    "exit_price": 0.05587,
+    "pnl_pct": 1.095,
+    "exit_ts": "2026-12-04T10:01:24.328607+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "ETC",
+    "level": "0",
+    "entry_price": 5.33,
+    "exit_price": 5.26,
+    "pnl_pct": -1.413,
+    "exit_ts": "2026-12-04T10:01:24.328607+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "FIL",
+    "level": "1",
+    "entry_price": 0.4875,
+    "exit_price": 0.495,
+    "pnl_pct": 1.438,
+    "exit_ts": "2026-12-04T10:01:24.328607+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "SUI",
+    "level": "1",
+    "entry_price": 0.6338,
+    "exit_price": 0.6409,
+    "pnl_pct": 1.02,
+    "exit_ts": "2026-12-04T10:01:24.328607+03:00",
+    "reason": "trail"
   }
 ]
