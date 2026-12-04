@@ -46726,5 +46726,113 @@
     "pnl_pct": -0.921,
     "exit_ts": "2026-12-04T17:31:20.605457+03:00",
     "reason": "trend"
+  },
+  {
+    "coin": "ADA",
+    "level": "0",
+    "entry_price": 0.1397,
+    "exit_price": 0.1376,
+    "pnl_pct": -1.603,
+    "exit_ts": "2026-12-04T17:46:06.848525+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "DOGE",
+    "level": "0",
+    "entry_price": 0.05512,
+    "exit_price": 0.05556,
+    "pnl_pct": 0.698,
+    "exit_ts": "2026-12-04T17:46:06.848525+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "AVAX",
+    "level": "0",
+    "entry_price": 6.085999965667725,
+    "exit_price": 6.024,
+    "pnl_pct": -1.119,
+    "exit_ts": "2026-12-04T17:46:06.848525+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "HBAR",
+    "level": "0",
+    "entry_price": 0.04876,
+    "exit_price": 0.04773,
+    "pnl_pct": -2.212,
+    "exit_ts": "2026-12-04T17:46:06.848525+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "HBAR",
+    "level": "1",
+    "entry_price": 0.04829,
+    "exit_price": 0.04773,
+    "pnl_pct": -1.26,
+    "exit_ts": "2026-12-04T17:46:06.848525+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "IMX",
+    "level": "0",
+    "entry_price": 0.0875,
+    "exit_price": 0.0851,
+    "pnl_pct": -2.843,
+    "exit_ts": "2026-12-04T17:46:06.848525+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "IMX",
+    "level": "1",
+    "entry_price": 0.0862,
+    "exit_price": 0.0851,
+    "pnl_pct": -1.376,
+    "exit_ts": "2026-12-04T17:46:06.848525+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "TIA",
+    "level": "0",
+    "entry_price": 0.2996,
+    "exit_price": 0.2926,
+    "pnl_pct": -2.436,
+    "exit_ts": "2026-12-04T17:46:06.848525+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "TIA",
+    "level": "1",
+    "entry_price": 0.2996,
+    "exit_price": 0.2926,
+    "pnl_pct": -2.436,
+    "exit_ts": "2026-12-04T17:46:06.848525+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "TIA",
+    "level": "2",
+    "entry_price": 0.2996,
+    "exit_price": 0.2926,
+    "pnl_pct": -2.436,
+    "exit_ts": "2026-12-04T17:46:06.848525+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "SEI",
+    "level": "0",
+    "entry_price": 0.03384,
+    "exit_price": 0.03316,
+    "pnl_pct": -2.109,
+    "exit_ts": "2026-12-04T17:46:06.848525+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "SEI",
+    "level": "1",
+    "entry_price": 0.03359,
+    "exit_price": 0.03316,
+    "pnl_pct": -1.38,
+    "exit_ts": "2026-12-04T17:46:06.848525+03:00",
+    "reason": "trend"
   }
 ]
