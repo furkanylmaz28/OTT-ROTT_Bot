@@ -46393,5 +46393,41 @@
     "pnl_pct": -0.44,
     "exit_ts": "2026-12-04T12:31:21.901220+03:00",
     "reason": "trend"
+  },
+  {
+    "coin": "ETH",
+    "level": "0",
+    "entry_price": 1549.58,
+    "exit_price": 1545.96,
+    "pnl_pct": -0.334,
+    "exit_ts": "2026-12-04T13:01:27.901549+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "ETH",
+    "level": "1",
+    "entry_price": 1549.58,
+    "exit_price": 1545.96,
+    "pnl_pct": -0.334,
+    "exit_ts": "2026-12-04T13:01:27.901549+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "SOL",
+    "level": "0",
+    "entry_price": 66.65,
+    "exit_price": 66.52,
+    "pnl_pct": -0.295,
+    "exit_ts": "2026-12-04T13:01:27.901549+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "SOL",
+    "level": "1",
+    "entry_price": 66.65,
+    "exit_price": 66.52,
+    "pnl_pct": -0.295,
+    "exit_ts": "2026-12-04T13:01:27.901549+03:00",
+    "reason": "trend"
   }
 ]
