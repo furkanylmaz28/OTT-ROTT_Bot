@@ -46834,5 +46834,23 @@
     "pnl_pct": -1.38,
     "exit_ts": "2026-12-04T17:46:06.848525+03:00",
     "reason": "trend"
+  },
+  {
+    "coin": "SEI",
+    "level": "0",
+    "entry_price": 0.0332,
+    "exit_price": 0.03301,
+    "pnl_pct": -0.672,
+    "exit_ts": "2026-12-04T18:15:59.321133+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "SEI",
+    "level": "1",
+    "entry_price": 0.0332,
+    "exit_price": 0.03301,
+    "pnl_pct": -0.672,
+    "exit_ts": "2026-12-04T18:15:59.321133+03:00",
+    "reason": "trend"
   }
 ]
