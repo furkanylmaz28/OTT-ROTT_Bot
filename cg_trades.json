@@ -46654,5 +46654,32 @@
     "pnl_pct": 1.217,
     "exit_ts": "2026-12-04T16:01:29.507815+03:00",
     "reason": "trail"
+  },
+  {
+    "coin": "DOT",
+    "level": "0",
+    "entry_price": 0.606,
+    "exit_price": 0.6,
+    "pnl_pct": -1.09,
+    "exit_ts": "2026-12-04T17:01:34.326086+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "DOT",
+    "level": "1",
+    "entry_price": 0.606,
+    "exit_price": 0.6,
+    "pnl_pct": -1.09,
+    "exit_ts": "2026-12-04T17:01:34.326086+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "DOT",
+    "level": "2",
+    "entry_price": 0.606,
+    "exit_price": 0.6,
+    "pnl_pct": -1.09,
+    "exit_ts": "2026-12-04T17:01:34.326086+03:00",
+    "reason": "trend"
   }
 ]
