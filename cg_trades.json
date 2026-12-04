@@ -46555,5 +46555,14 @@
     "pnl_pct": -0.677,
     "exit_ts": "2026-12-04T14:31:22.266506+03:00",
     "reason": "trend"
+  },
+  {
+    "coin": "LINK",
+    "level": "0",
+    "entry_price": 8.593,
+    "exit_price": 8.579,
+    "pnl_pct": -0.263,
+    "exit_ts": "2026-12-04T15:46:00.488790+03:00",
+    "reason": "trend"
   }
 ]
