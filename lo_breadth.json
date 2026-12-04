@@ -1,22 +1,18 @@
 {
-  "ts": "2026-12-04T10:32:49.180594+03:00",
-  "bull": 12,
-  "bear": 21,
+  "ts": "2026-12-04T10:47:23.220761+03:00",
+  "bull": 8,
+  "bear": 25,
   "total": 33,
-  "bull_pct": 36.0,
+  "bull_pct": 24.0,
   "bull_syms": [
     "ENJSA",
     "ENKAI",
-    "GUBRF",
     "HALKB",
     "ISCTR",
     "THYAO",
     "TKFEN",
     "VAKBN",
-    "YKBNK",
-    "AEFES",
-    "ASTOR",
-    "ALARK"
+    "YKBNK"
   ],
   "bear_syms": [
     "AKBNK",
@@ -25,6 +21,7 @@
     "EKGYO",
     "EREGL",
     "FROTO",
+    "GUBRF",
     "KCHOL",
     "KRDMD",
     "MGROS",
@@ -37,21 +34,27 @@
     "TOASO",
     "TTKOM",
     "TUPRS",
+    "AEFES",
     "HEKTS",
     "ODAS",
-    "AKSEN"
+    "ASTOR",
+    "AKSEN",
+    "ALARK"
   ],
   "fresh_bear": [
     "AKBNK",
     "ASELS",
     "DOHOL",
     "EREGL",
-    "FROTO",
+    "GUBRF",
     "KCHOL",
     "KRDMD",
     "MGROS",
     "SISE",
     "TAVHL",
-    "TUPRS"
+    "TUPRS",
+    "AEFES",
+    "ASTOR",
+    "ALARK"
   ]
 }
