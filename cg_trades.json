@@ -46888,5 +46888,59 @@
     "pnl_pct": -1.737,
     "exit_ts": "2026-12-04T20:31:22.883931+03:00",
     "reason": "trend"
+  },
+  {
+    "coin": "ETH",
+    "level": "0",
+    "entry_price": 1568.67,
+    "exit_price": 1534.41,
+    "pnl_pct": -2.284,
+    "exit_ts": "2026-12-04T21:01:27.831103+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "ETH",
+    "level": "1",
+    "entry_price": 1568.67,
+    "exit_price": 1534.41,
+    "pnl_pct": -2.284,
+    "exit_ts": "2026-12-04T21:01:27.831103+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "DOGE",
+    "level": "0",
+    "entry_price": 0.05556,
+    "exit_price": 0.05394,
+    "pnl_pct": -3.016,
+    "exit_ts": "2026-12-04T21:01:27.831103+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "DOGE",
+    "level": "1",
+    "entry_price": 0.05472,
+    "exit_price": 0.05394,
+    "pnl_pct": -1.525,
+    "exit_ts": "2026-12-04T21:01:27.831103+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "SUI",
+    "level": "0",
+    "entry_price": 0.6451,
+    "exit_price": 0.604,
+    "pnl_pct": -6.471,
+    "exit_ts": "2026-12-04T21:01:27.831103+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "SUI",
+    "level": "1",
+    "entry_price": 0.6273,
+    "exit_price": 0.604,
+    "pnl_pct": -3.814,
+    "exit_ts": "2026-12-04T21:01:27.831103+03:00",
+    "reason": "trend"
   }
 ]
