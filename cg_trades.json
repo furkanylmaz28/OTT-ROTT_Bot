@@ -45880,5 +45880,14 @@
     "pnl_pct": -2.305,
     "exit_ts": "2026-12-04T02:31:16.668256+03:00",
     "reason": "trend"
+  },
+  {
+    "coin": "HBAR",
+    "level": "0",
+    "entry_price": 0.04989,
+    "exit_price": 0.05063,
+    "pnl_pct": 1.383,
+    "exit_ts": "2026-12-04T04:31:19.622193+03:00",
+    "reason": "trail"
   }
 ]
