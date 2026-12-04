@@ -46942,5 +46942,32 @@
     "pnl_pct": -3.814,
     "exit_ts": "2026-12-04T21:01:27.831103+03:00",
     "reason": "trend"
+  },
+  {
+    "coin": "DOGE",
+    "level": "0",
+    "entry_price": 0.05491,
+    "exit_price": 0.05443,
+    "pnl_pct": -0.974,
+    "exit_ts": "2026-12-04T21:46:03.932747+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "NEAR",
+    "level": "0",
+    "entry_price": 3.151,
+    "exit_price": 3.169,
+    "pnl_pct": 0.471,
+    "exit_ts": "2026-12-04T21:46:03.932747+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "APT",
+    "level": "1",
+    "entry_price": 0.3609,
+    "exit_price": 0.3671,
+    "pnl_pct": 1.618,
+    "exit_ts": "2026-12-04T21:46:03.932747+03:00",
+    "reason": "trail"
   }
 ]
