@@ -45916,5 +45916,14 @@
     "pnl_pct": -0.75,
     "exit_ts": "2026-12-04T05:01:14.995713+03:00",
     "reason": "trend"
+  },
+  {
+    "coin": "SEI",
+    "level": "2",
+    "entry_price": 0.03366,
+    "exit_price": 0.03412,
+    "pnl_pct": 1.267,
+    "exit_ts": "2026-12-04T05:31:10.880361+03:00",
+    "reason": "trail"
   }
 ]
