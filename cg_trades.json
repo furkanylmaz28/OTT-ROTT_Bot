@@ -46483,5 +46483,59 @@
     "pnl_pct": -0.937,
     "exit_ts": "2026-12-04T13:46:10.053085+03:00",
     "reason": "trend"
+  },
+  {
+    "coin": "ETH",
+    "level": "0",
+    "entry_price": 1553.98,
+    "exit_price": 1568.67,
+    "pnl_pct": 0.845,
+    "exit_ts": "2026-12-04T14:01:28.697140+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "ETH",
+    "level": "1",
+    "entry_price": 1553.98,
+    "exit_price": 1568.67,
+    "pnl_pct": 0.845,
+    "exit_ts": "2026-12-04T14:01:28.697140+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "BCH",
+    "level": "2",
+    "entry_price": 196.6,
+    "exit_price": 200.1,
+    "pnl_pct": 1.68,
+    "exit_ts": "2026-12-04T14:01:28.697140+03:00",
+    "reason": "trail"
+  },
+  {
+    "coin": "IMX",
+    "level": "0",
+    "entry_price": 0.0869,
+    "exit_price": 0.0863,
+    "pnl_pct": -0.79,
+    "exit_ts": "2026-12-04T14:01:28.697140+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "SEI",
+    "level": "0",
+    "entry_price": 0.03384,
+    "exit_price": 0.03345,
+    "pnl_pct": -1.252,
+    "exit_ts": "2026-12-04T14:01:28.697140+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "SEI",
+    "level": "1",
+    "entry_price": 0.03384,
+    "exit_price": 0.03345,
+    "pnl_pct": -1.252,
+    "exit_ts": "2026-12-04T14:01:28.697140+03:00",
+    "reason": "trend"
   }
 ]
