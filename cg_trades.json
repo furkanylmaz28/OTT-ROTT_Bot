@@ -45952,5 +45952,68 @@
     "pnl_pct": -0.612,
     "exit_ts": "2026-12-04T06:46:03.102346+03:00",
     "reason": "trend"
+  },
+  {
+    "coin": "BTC",
+    "level": "0",
+    "entry_price": 54090.4,
+    "exit_price": 52143.0,
+    "pnl_pct": -3.7,
+    "exit_ts": "2026-12-04T07:01:22.785024+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "BTC",
+    "level": "1",
+    "entry_price": 54090.4,
+    "exit_price": 52143.0,
+    "pnl_pct": -3.7,
+    "exit_ts": "2026-12-04T07:01:22.785024+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "BTC",
+    "level": "2",
+    "entry_price": 54090.4,
+    "exit_price": 52143.0,
+    "pnl_pct": -3.7,
+    "exit_ts": "2026-12-04T07:01:22.785024+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "LTC",
+    "level": "0",
+    "entry_price": 40.28,
+    "exit_price": 39.82,
+    "pnl_pct": -1.242,
+    "exit_ts": "2026-12-04T07:01:22.785024+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "LTC",
+    "level": "1",
+    "entry_price": 40.28,
+    "exit_price": 39.82,
+    "pnl_pct": -1.242,
+    "exit_ts": "2026-12-04T07:01:22.785024+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "ETC",
+    "level": "0",
+    "entry_price": 5.4,
+    "exit_price": 5.28,
+    "pnl_pct": -2.322,
+    "exit_ts": "2026-12-04T07:01:22.785024+03:00",
+    "reason": "trend"
+  },
+  {
+    "coin": "ETC",
+    "level": "1",
+    "entry_price": 5.35,
+    "exit_price": 5.28,
+    "pnl_pct": -1.408,
+    "exit_ts": "2026-12-04T07:01:22.785024+03:00",
+    "reason": "trend"
   }
 ]
